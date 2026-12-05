@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">إدارة البيانات</string>
+    <!-- اتركه فارغاً ليسألك التطبيق عن عنوان الخادم أول مرة، أو اكتب عنوانه هنا مثل: http://192.168.1.10:8080 -->
+    <string name="default_server"></string>
+</resources>
